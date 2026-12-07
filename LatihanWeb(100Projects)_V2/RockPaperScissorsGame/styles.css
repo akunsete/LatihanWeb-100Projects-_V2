@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1f1f1;
+    font-family: "Arial", sans-serif;
+}
+
+.Containers {
+    max-height: 100vh;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.Description {
+    font-size: 21px;
+    font-weight: 600;
+    font-family: "Arial", sans-serif;
+}
+
+.Content {
+    margin-top: 21px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ImageContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.Rock {
+    background-color: red;
+}
+
+.Paper {
+    background-color: green;
+}
+
+.Scissors {
+    background-color: yellow;
+}
+
+.Choose {
+    cursor: pointer;
+    max-width: 75px;
+    max-height: 65px;
+    width: 75px;
+    height: 65px;
+    padding: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    border-radius: 4px;
+    transition: opacity .1s ease-in;
+}
+
+.Outputs {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Choose:hover {
+    opacity: 0.75;
+}
+
+.Information {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.Score {
+    color: rgb(94, 94, 253);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.ComputerScore {
+    color: rgb(255, 0, 0);
+    font-size: 18px;
+    font-weight: 600;    
+}

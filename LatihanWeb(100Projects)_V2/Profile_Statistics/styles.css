@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: yellow;
+    font-family: cursive;
+}
+
+.Container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.Experience {
+    position: relative;
+    max-width: 230px;
+    width: 230px;
+    min-height: 130px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid;
+    border-style: dotted;
+}
+
+.iconJobContainer {
+    position: absolute;
+    top: -35px;
+    z-index: 2;
+}
+
+.icon {
+    width: 48px;
+    height: auto;
+}
+
+.Number {
+    color: green;
+    font-family: cursive;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.Description {
+    font-size: 16px;
+    font-weight: bold;
+}

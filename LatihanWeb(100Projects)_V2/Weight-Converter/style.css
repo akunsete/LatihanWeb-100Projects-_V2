@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);    
+}
+
+.Container {
+    max-width: 380px;
+    width: 380px;    
+    padding: 30px;
+    margin: 250px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    background-color: rgb(255, 255, 255,.5);
+    gap: 12px;
+    border-radius: 6px;
+    box-shadow: 0px 0px 14px black;
+}
+
+.ContentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;    
+}
+
+.Header {
+    color: #2A7B9B;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.poundsText {
+    color: #2A7B9B;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.Content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+}
+
+.inputWeight {
+    max-width: 250px;
+    width: 250px;
+    padding: 12px;
+    background-color: rgb(255, 255, 255,.5);
+    border-radius: 6px;
+    border: none;
+}
+
+.textOutput {
+    color: #2A7B9B;
+}
+
+.inputWeight:active {
+    border: none;
+}

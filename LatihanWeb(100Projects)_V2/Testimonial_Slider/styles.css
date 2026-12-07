@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: cursive;
+    background-color: #0B0C10 ;
+}
+
+.content{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.ContainerSlideBar {
+    max-width: 500px;
+    padding: 50px 20px 50px 20px;
+    position: relative;
+    background-color: #1F2833;
+    border-radius: 6px; 
+    box-shadow: 2px 2px 8px #1F2833;
+}
+
+.PhotoProfile {
+    position: absolute;
+    top: -45px;
+    left: 100px;
+    display: flex;    
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: auto;
+}
+
+.Descriptions {
+    max-width: 650px;       
+}
+
+.Username {
+    margin-top: 12px;
+    color: #66FCF1 ;
+    font-size: 13px;
+}

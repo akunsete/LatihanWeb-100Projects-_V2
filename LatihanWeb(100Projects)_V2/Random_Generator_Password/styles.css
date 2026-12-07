@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.Container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+}
+
+.Content {
+    max-width: 425px;
+    width: 425px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 12px;
+    padding: 32px;
+    background-color: pink;
+    border-radius: 8px;
+    box-shadow: 1px 3px 8px black;
+}
+
+.Header {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.contentInput {
+    position: relative;
+}
+
+.InputPassword {
+    max-width: 425px;
+    width: 425px;
+    min-height: 35px;
+    padding: 6px;
+    font-size: 24px;
+    background: transparent;    
+    border: 2px solid  black;
+    border-radius: 8px;
+}
+
+.containerIcon{
+    position: absolute;
+    top: 8px;
+    right: 6px;
+}
+
+.IconCopy {
+    cursor: pointer;
+    width: 32px;
+    height: auto;
+}
+
+.GenerateBtn {   
+    cursor: pointer;
+    max-width: 125px; 
+    width: 125px;
+    padding: 8px;
+    color: white;    
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    border: none;
+    border-radius: 4px;
+}

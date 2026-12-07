@@ -1,0 +1,63 @@
+/* final version */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: gainsboro;
+    overflow: hidden;
+}
+
+.Container {
+    max-width: 450px;
+    margin: 180px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    background-color: white; 
+    border-radius: 6px;   
+    box-shadow: black;
+}
+
+.title {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.content1 {
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.Command {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.InputDate {
+    font-family: 'Courier New', Courier, monospace;
+    max-width: 250px;
+    width: 250px;
+    padding: 8px;
+    border: 1px grey solid;
+    border-radius: 6px;
+}
+
+.CalculateBtn {
+    padding: 8px 12px;
+    color: white;
+    background-color: rgb(43, 137, 244);
+    font-family: sans-serif;
+    font-weight: 500;
+    border-radius: 6px;
+    border: 0;
+}
+
+.OutputDate {
+    font-size: 20px;
+    font-weight: bold;
+}

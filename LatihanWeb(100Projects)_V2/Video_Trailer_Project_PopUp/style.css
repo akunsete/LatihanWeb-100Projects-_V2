@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+}
+
+.VideoContainer {
+    visibility: hidden;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.closeBtnIcon {
+    cursor: pointer;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    width: 24px;
+    height: auto;
+    fill: white;    
+}
+
+.hsrCollab {
+    position: relative;
+    max-width: 65%;
+    border-radius: 6px;
+}
+
+.Container {
+    margin: 60px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hsrFateCollab {
+    max-width: 70%; 
+    border-radius: 6px;
+}
+
+.imageContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+}
+
+.title {
+    
+    color: white;
+    font-size: 28px;
+}
+
+.description {
+    max-width: 500px;
+    width: 500px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.watchBtn {
+    cursor: pointer;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: white;
+    border: none;
+    border-radius: 6px;
+}
